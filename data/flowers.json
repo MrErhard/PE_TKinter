@@ -1,0 +1,22 @@
+{
+    "Rose": {
+        "price": 10,
+        "stock": 49
+    },
+    "Tulip": {
+        "price": 7,
+        "stock": 40
+    },
+    "Lily": {
+        "price": 12,
+        "stock": 20
+    },
+    "Daisy": {
+        "price": 5,
+        "stock": 30
+    },
+    "Orchid": {
+        "price": 5,
+        "stock": 29
+    }
+}
